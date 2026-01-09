@@ -1,0 +1,5 @@
+{
+  "name": "Veritas AI",
+  "description": "A high-precision fact-checking assistant that extracts and verifies factual claims in real-time using high-authority sources and epistemic analysis.",
+  "requestFramePermissions": []
+}
